@@ -9,7 +9,7 @@ Let's make sure we look at every file:
 | Status | File | Reviewer | Notes |
 | :--- | :--- | :--- | :--- |
 |  |  `contact_us.md` | | |
-|  |  `index.md` | | |
+| ✅ |  `index.md` | Alejandro | LGTM, made minor edits |
 |  |  `login.md` | | |
 |  |  `meetings.md` | | |
 |  |  `privacy_policy.md` | | |
