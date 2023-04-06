@@ -1,6 +1,4 @@
-# Troubleshooting build issues
-
-## Fixing issues with the Gemfile in the CI
+# Fixing issues with the Gemfile in the CI
 
 Most likely, if the CI is failing when restoring Gems, you updated the Gemfile and forgot to update `Gemfile.lock`. To update the lock file, **delete** it from disk and run the server script again. It will automatically regenerate the lock file.
 
